@@ -1,0 +1,223 @@
+{
+  "format": 1,
+  "generated": "2026-12-11",
+  "baseline": {
+    "title": "Local reductions at edge codegrees eight and nine for Tuza's conjecture",
+    "author": "Scott Schubr",
+    "doi": "10.5281/zenodo.24764111"
+  },
+  "claim": "All 18 codegree-eight common-neighbor root types left open by the baseline package are contact-complete in the stated contact-family model.",
+  "completed_roots": 18,
+  "census": "424/424",
+  "root_298": {
+    "pair_orbits": 34171,
+    "templates": 44
+  },
+  "standard_root_totals": {
+    "roots": 17,
+    "raw_states": 140706,
+    "raw_pairs": 974838734,
+    "unique_graphs": 218193
+  },
+  "all_verification": "PASS",
+  "records": [
+    {
+      "root": 256,
+      "file": "complete_256_certificates.json",
+      "bytes": 2925338,
+      "sha256": "4207b9d6a016d17f08847768abadef734ca610f0b7c3b28a3bf0da3b961d6c93",
+      "verification": "PASS",
+      "raw_states": 4310,
+      "raw_pairs": 9290205,
+      "unique_graphs": 6196,
+      "unresolved": 0
+    },
+    {
+      "root": 298,
+      "file": "complete_298_certificates.json",
+      "bytes": 428699,
+      "sha256": "d23b48e0ba7cbb34dbd6c5c5ab0289b220238e113bbebdbc4adfa3a14e10cb2d",
+      "verification": "PASS",
+      "raw_states": 194,
+      "pair_orbits": 34171,
+      "templates": 44,
+      "verified_orbits": 34171
+    },
+    {
+      "root": 300,
+      "file": "complete_300_certificates.json",
+      "bytes": 5287427,
+      "sha256": "d92811def03e36f5c9736cf105ec5ec7c139743e8b682ab5044d9a1cc9a6d1fe",
+      "verification": "PASS",
+      "raw_states": 7298,
+      "raw_pairs": 26634051,
+      "unique_graphs": 11172,
+      "unresolved": 0
+    },
+    {
+      "root": 301,
+      "file": "complete_301_certificates.json",
+      "bytes": 4401388,
+      "sha256": "880503b4999805e53ba15f88ec95ea6a8ba9aefb1ace66d744a621524b22e9f6",
+      "verification": "PASS",
+      "raw_states": 6080,
+      "raw_pairs": 18486240,
+      "unique_graphs": 9301,
+      "unresolved": 0
+    },
+    {
+      "root": 318,
+      "file": "complete_318_certificates.json",
+      "bytes": 880024,
+      "sha256": "d8bf0a1acf8a6eabeba0cf8fc7f155d1ee35c69b3641c06acecbfe2310522225",
+      "verification": "PASS",
+      "raw_states": 1205,
+      "raw_pairs": 726615,
+      "unique_graphs": 1874,
+      "unresolved": 0
+    },
+    {
+      "root": 362,
+      "file": "complete_362_certificates.json",
+      "bytes": 9314453,
+      "sha256": "fbac1b8924469b4c4a0bef4ad77f2066f1657725624457b1336bf879c2662b7b",
+      "verification": "PASS",
+      "raw_states": 11148,
+      "raw_pairs": 62144526,
+      "unique_graphs": 19652,
+      "unresolved": 0
+    },
+    {
+      "root": 365,
+      "file": "complete_365_certificates.json",
+      "bytes": 17545188,
+      "sha256": "9083a8224669d10ab0f902655dd37a6b4f6dfcc29bc451339dc638d5b7f5f2d3",
+      "verification": "PASS",
+      "raw_states": 27224,
+      "raw_pairs": 370586700,
+      "unique_graphs": 36944,
+      "unresolved": 0
+    },
+    {
+      "root": 371,
+      "file": "complete_371_certificates.json",
+      "bytes": 1522909,
+      "sha256": "801d41560aed3073cb2ad330957e4634944db8c01521a3c9f0866428863ce1cf",
+      "verification": "PASS",
+      "raw_states": 1769,
+      "raw_pairs": 1565565,
+      "unique_graphs": 3236,
+      "unresolved": 0
+    },
+    {
+      "root": 394,
+      "file": "complete_394_certificates.json",
+      "bytes": 2028184,
+      "sha256": "0aff4e7b98eb65472712ec89283eb1ba99d2d7dd02c347e7fbe8b8c1172d0e01",
+      "verification": "PASS",
+      "raw_states": 2510,
+      "raw_pairs": 3151305,
+      "unique_graphs": 4311,
+      "unresolved": 0
+    },
+    {
+      "root": 401,
+      "file": "complete_401_certificates.json",
+      "bytes": 2849085,
+      "sha256": "d5559c9e2bffb7a28596a06126e6c500da219875a62fedcd0e93ef9bbe9f88a2",
+      "verification": "PASS",
+      "raw_states": 3434,
+      "raw_pairs": 5897895,
+      "unique_graphs": 6035,
+      "unresolved": 0
+    },
+    {
+      "root": 409,
+      "file": "complete_409_certificates.json",
+      "bytes": 8869747,
+      "sha256": "fca9d56fd77a0778e950e14e60e8c6ddcb494bf8baa9118ce6d1934fff5344e1",
+      "verification": "PASS",
+      "raw_states": 13191,
+      "raw_pairs": 87007836,
+      "unique_graphs": 18742,
+      "unresolved": 0
+    },
+    {
+      "root": 411,
+      "file": "complete_411_certificates.json",
+      "bytes": 12825602,
+      "sha256": "e199aff6c8e582eb02caffc393c7afafdf644e27a8a6b13e381e2f7903690c4f",
+      "verification": "PASS",
+      "raw_states": 16754,
+      "raw_pairs": 140356635,
+      "unique_graphs": 27031,
+      "unresolved": 0
+    },
+    {
+      "root": 412,
+      "file": "complete_412_certificates.json",
+      "bytes": 9775682,
+      "sha256": "671835d0650ca160261fe506f8b8b8ef032ad6fd795e7460d7c8d972a1b06e6d",
+      "verification": "PASS",
+      "raw_states": 12378,
+      "raw_pairs": 76613631,
+      "unique_graphs": 20633,
+      "unresolved": 0
+    },
+    {
+      "root": 417,
+      "file": "complete_417_certificates.json",
+      "bytes": 3361400,
+      "sha256": "22091a6aff94efa7d4931cf5ddf722b61e3ae20fc416b75b8a365543f636905d",
+      "verification": "PASS",
+      "raw_states": 3981,
+      "raw_pairs": 7926171,
+      "unique_graphs": 7134,
+      "unresolved": 0
+    },
+    {
+      "root": 418,
+      "file": "complete_418_certificates.json",
+      "bytes": 10277052,
+      "sha256": "4398dcafa6af142225ec883d633335ae6e517a1f02544c962ca446f2bb34242d",
+      "verification": "PASS",
+      "raw_states": 15409,
+      "raw_pairs": 118726345,
+      "unique_graphs": 21725,
+      "unresolved": 0
+    },
+    {
+      "root": 419,
+      "file": "complete_419_certificates.json",
+      "bytes": 6571264,
+      "sha256": "acbbc1ca4ad125c928b5c8ce6252d24d126ba08ee8879366a22a7a52f40a1aa0",
+      "verification": "PASS",
+      "raw_states": 7277,
+      "raw_pairs": 26481003,
+      "unique_graphs": 13912,
+      "unresolved": 0
+    },
+    {
+      "root": 422,
+      "file": "complete_422_certificates.json",
+      "bytes": 4437319,
+      "sha256": "b51b73902356025ecd49e574fee9529a22eeddec7bfa9011fccf16d6c4bbfde7",
+      "verification": "PASS",
+      "raw_states": 6178,
+      "raw_pairs": 19086931,
+      "unique_graphs": 9411,
+      "unresolved": 0
+    },
+    {
+      "root": 423,
+      "file": "complete_423_certificates.json",
+      "bytes": 413944,
+      "sha256": "d1b72f22f567bfee412168054fad2e86048578a6860a06575331cc3063ed997c",
+      "verification": "PASS",
+      "raw_states": 560,
+      "raw_pairs": 157080,
+      "unique_graphs": 884,
+      "unresolved": 0
+    }
+  ]
+}

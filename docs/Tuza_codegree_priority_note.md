@@ -4,6 +4,24 @@
 
 **Status:** Research note and certificate package, not yet peer reviewed.
 
+## Superseding update: 2026-12-11
+
+The codegree-eight census has now been completed. All 18 baseline root types
+
+```text
+256, 298, 300, 301, 318, 362, 365, 371, 394,
+401, 409, 411, 412, 417, 418, 419, 422, 423
+```
+
+are contact-complete, taking the census from `406/424` to `424/424`.
+Together with the codegree-nine result, all 24 root types omitted by the
+baseline certificate census are now covered in the stated contact-family
+model.
+
+See `Tuza_codegree8_complete_2026-12-11.md` and
+`../artifacts/Tuza_codegree8_complete.zip`. The sections below preserve the
+earlier 2026-12-07 checkpoint and are not the current status.
+
 ## Baseline
 
 The baseline is:
@@ -91,7 +109,7 @@ to
 - 6,196 exact reduction certificates;
 - verifier result: PASS.
 
-This gives a verified codegree-eight census of at least
+This gave a verified codegree-eight census at the 2026-12-07 checkpoint of
 
 ```text
 408 / 424
@@ -129,8 +147,10 @@ repository or preprint server with an immutable commit or DOI.
 
 This note does not claim:
 
-- all codegree-eight types;
 - a complete maximum-degree-eleven proof;
 - Tuza's conjecture;
 - a new universal coefficient.
+
+The later 2026-12-11 package does claim completion of all 424 codegree-eight
+types within the baseline contact-family model.
 

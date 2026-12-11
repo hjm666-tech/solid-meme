@@ -7,11 +7,11 @@
    `Contact-complete codegree reductions for Tuza's conjecture`
 
 4. Record the first public commit SHA.
-5. Create a GitHub release/tag:
+5. Create or update a GitHub release/tag:
 
-   `v1.0.0`
+   `v1.1.0`
 
-6. Attach or reference the three archives under `artifacts/`.
+6. Attach or reference the four archives under `artifacts/`.
 7. Optionally mirror the same commit snapshot to Zenodo to obtain a DOI.
 8. After obtaining a DOI, add it to `README.md` and
    `CITATION.cff`.

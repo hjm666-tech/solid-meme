@@ -32,10 +32,12 @@ from `15465/15471` to `15471/15471`.
 
 ### Codegree eight
 
-The following root types are contact-complete:
+All 18 root types left open by the baseline certificate census are now
+contact-complete:
 
 ```text
-256, 298
+256, 298, 300, 301, 318, 362, 365, 371, 394,
+401, 409, 411, 412, 417, 418, 419, 422, 423
 ```
 
 Type 298:
@@ -44,14 +46,16 @@ Type 298:
 - 44 reusable templates;
 - independent verifier PASS.
 
-Type 256:
+The other 17 roots contain:
 
-- 9,290,205 raw contact pairs;
-- 6,196 distinct local edge sets;
-- 6,196 exact reduction certificates;
-- independent verifier PASS.
+- 140,706 raw contact states;
+- 974,838,734 raw contact pairs;
+- 218,193 distinct local edge sets;
+- 218,193 exact reduction certificates;
+- zero unresolved local graphs.
 
-This gives at least `408/424` completed codegree-eight common-neighbor types.
+This gives `424/424` completed codegree-eight common-neighbor types under
+the baseline contact-family model.
 
 ## Method
 
@@ -66,30 +70,51 @@ endpoint spokes, while maintaining:
 
 ## Artifacts
 
+- `artifacts/Tuza_codegree8_complete.zip`
 - `artifacts/Tuza_codegree9_complete.zip`
 - `artifacts/Tuza_298_complete.zip`
 - `artifacts/Tuza_256_complete.zip`
+- `artifacts/SHA256SUMS.txt`
+- `docs/codegree8_manifest.json`
+- `docs/Tuza_codegree8_complete_2026-12-11.md`
 - `docs/Tuza_codegree_priority_note.md`
 - `docs/Tuza_codegree_8_9_阶段报告.md`
 
 Each archive contains the relevant certificate files, Python verifier, and
 reproduction instructions.
 
+For the complete codegree-eight archive, verification uses only Python's
+standard library:
+
+```powershell
+python verify_all_codegree8.py
+```
+
+Expected final line:
+
+```json
+{"codegree_eight_roots": 18, "result": "PASS"}
+```
+
 ## Scope and limitations
 
 This repository does not claim:
 
-- all 424 codegree-eight types;
 - a complete maximum-degree-eleven proof;
 - a new universal coefficient for Tuza's conjecture;
 - a solution to Tuza's conjecture;
 - peer-reviewed status.
 
+The completed census is a finite contact-family reduction result in the
+baseline paper's model. It is not an independent formalization of every
+upstream lemma in the maximum-degree-eleven programme.
+
 ## Status
 
-The exact certificates and finite checks were independently replayed using
-Python's standard library. The research note has not yet undergone journal
-peer review.
+Version `1.1.0` records the complete codegree-eight archive. The exact
+certificates and finite checks were independently replayed using Python's
+standard library. The research note has not yet undergone journal peer
+review.
 
 AI tools assisted with certificate generation, code, and exposition. The
 human author remains responsible for the mathematical claims.
