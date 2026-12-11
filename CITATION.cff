@@ -9,10 +9,10 @@ authors:
     given-names: "Ruijun"
 repository-code: "https://github.com/HJM666-TECH/solid-meme"
 abstract: >-
-  Exact contact-family reductions closing all 18 codegree-eight and all six
-  codegree-nine root types omitted by the baseline certificate census in the
-  maximum-degree-eleven programme for Tuza's triangle packing-covering
-  conjecture.
+  Correction release retaining exact contact-family reductions for six
+  codegree-nine root types and codegree-eight root 298, and retracting an
+  invalid root-256 certificate in the maximum-degree-eleven programme for
+  Tuza's triangle packing-covering conjecture.
 keywords:
   - Tuza conjecture
   - triangle packing

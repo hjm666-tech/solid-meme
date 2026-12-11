@@ -11,7 +11,7 @@
 
    `v1.1.0`
 
-6. Attach or reference the four archives under `artifacts/`.
+6. Attach or reference the two validated archives under `artifacts/`.
 7. Optionally mirror the same commit snapshot to Zenodo to obtain a DOI.
 8. After obtaining a DOI, add it to `README.md` and
    `CITATION.cff`.
