@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository or its certificates, please cite this record and the baseline paper."
+title: "Contact-complete codegree reductions for Tuza's conjecture"
+type: software
+version: "1.0.0"
+date-released: "2026-12-07"
+authors:
+  - family-names: "Pu"
+    given-names: "Ruijun"
+repository-code: "https://github.com/HJM666-TECH/solid-meme"
+abstract: >-
+  Exact contact-family reductions for six codegree-nine root types and
+  codegree-eight roots 256 and 298 in the maximum-degree-eleven programme for
+  Tuza's triangle packing-covering conjecture.
+keywords:
+  - Tuza conjecture
+  - triangle packing
+  - triangle covering
+  - codegree
+  - maximum degree eleven
+  - graph theory
+  - computer-assisted proof
+references:
+  - type: generic
+    title: "Local reductions at edge codegrees eight and nine for Tuza's conjecture"
+    authors:
+      - family-names: "Schubr"
+        given-names: "Scott"
+    doi: "10.5281/zenodo.24764111"
+
