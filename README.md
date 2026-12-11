@@ -46,6 +46,17 @@ The earlier root-256 certificate and the later `424/424` claim are retracted.
 See `docs/Tuza_retraction_2026-12-11.md` for the exact endpoint-mask error,
 the failed coverage check, and the corrected scope.
 
+### Codegree-eight leaf reduction
+
+Across the same 18 root types, a transferable one-triangle leaf reduction is
+verified for
+
+- 77,518 of 140,900 hard states;
+- 55.02% of the state domain;
+- 63,382 remaining exceptional states.
+
+This is a strict domain reduction. It does not complete any additional root.
+
 ## Method
 
 The reduction search uses the full reducible-edge definition. Deletion and
@@ -61,8 +72,11 @@ endpoint spokes, while maintaining:
 
 - `artifacts/Tuza_codegree9_complete.zip`
 - `artifacts/Tuza_298_complete.zip`
+- `artifacts/Tuza_leaf_reduction.zip`
 - `artifacts/SHA256SUMS.txt`
 - `docs/Tuza_retraction_2026-12-11.md`
+- `docs/Tuza_leaf_reduction_2026-12-11.md`
+- `docs/leaf_reduction_report.json`
 - `docs/Tuza_codegree_priority_note.md`
 - `docs/Tuza_codegree_8_9_阶段报告.md`
 
@@ -80,6 +94,18 @@ Expected output:
 
 ```json
 {"root": 298, "pair_orbits": 34171, "templates": 44, "verified": 34171, "result": "PASS"}
+```
+
+The leaf-domain verifier is also solver-free:
+
+```powershell
+python verify_leaf_reductions.py
+```
+
+Expected final line:
+
+```json
+{"total_states": 140900, "leaf_reducible": 77518, "exceptions": 63382, "result": "PASS"}
 ```
 
 ## Scope and limitations

@@ -1,0 +1,118 @@
+{
+  "roots": [
+    256,
+    298,
+    300,
+    301,
+    318,
+    362,
+    365,
+    371,
+    394,
+    401,
+    409,
+    411,
+    412,
+    417,
+    418,
+    419,
+    422,
+    423
+  ],
+  "total_states": 140900,
+  "leaf_reducible": 77518,
+  "exceptions": 63382,
+  "by_root": {
+    "256": {
+      "states": 4310,
+      "leaf_reducible": 2905,
+      "exceptions": 1405
+    },
+    "298": {
+      "states": 194,
+      "leaf_reducible": 188,
+      "exceptions": 6
+    },
+    "300": {
+      "states": 7298,
+      "leaf_reducible": 4795,
+      "exceptions": 2503
+    },
+    "301": {
+      "states": 6080,
+      "leaf_reducible": 5178,
+      "exceptions": 902
+    },
+    "318": {
+      "states": 1205,
+      "leaf_reducible": 757,
+      "exceptions": 448
+    },
+    "362": {
+      "states": 11148,
+      "leaf_reducible": 6345,
+      "exceptions": 4803
+    },
+    "365": {
+      "states": 27224,
+      "leaf_reducible": 15400,
+      "exceptions": 11824
+    },
+    "371": {
+      "states": 1769,
+      "leaf_reducible": 737,
+      "exceptions": 1032
+    },
+    "394": {
+      "states": 2510,
+      "leaf_reducible": 1531,
+      "exceptions": 979
+    },
+    "401": {
+      "states": 3434,
+      "leaf_reducible": 2100,
+      "exceptions": 1334
+    },
+    "409": {
+      "states": 13191,
+      "leaf_reducible": 7067,
+      "exceptions": 6124
+    },
+    "411": {
+      "states": 16754,
+      "leaf_reducible": 9442,
+      "exceptions": 7312
+    },
+    "412": {
+      "states": 12378,
+      "leaf_reducible": 6448,
+      "exceptions": 5930
+    },
+    "417": {
+      "states": 3981,
+      "leaf_reducible": 1599,
+      "exceptions": 2382
+    },
+    "418": {
+      "states": 15409,
+      "leaf_reducible": 6750,
+      "exceptions": 8659
+    },
+    "419": {
+      "states": 7277,
+      "leaf_reducible": 3209,
+      "exceptions": 4068
+    },
+    "422": {
+      "states": 6178,
+      "leaf_reducible": 2813,
+      "exceptions": 3365
+    },
+    "423": {
+      "states": 560,
+      "leaf_reducible": 254,
+      "exceptions": 306
+    }
+  },
+  "result": "PASS"
+}
