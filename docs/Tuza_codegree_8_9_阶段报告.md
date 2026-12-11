@@ -289,22 +289,29 @@ D23B48E0BA7CBB34DBD6C5C5AB0289B220238E113BBEBDBC4ADFA3A14E10CB2D
 {"root":256,"unique_graphs":6196,"result":"PASS"}
 ```
 
+**2026-12-11 correction:** the root-256 result in this historical section is
+retracted. The generator placed the second endpoint's contacts on private
+vertices `10,11` instead of `12,13`, and the old verifier did not test full
+contact-domain coverage. The current valid codegree-eight scope is root 298
+only, giving `407/424`. See `Tuza_retraction_2026-12-11.md`.
+
 因此 codegree-eight 当前已完成：
 
 \[
-298,\ 256.
+298.
 \]
 
-即 `2/18` 个原缺口根类型，剩余 16 个：
+即 `1/18` 个原缺口根类型，剩余 17 个：
 
 \[
+256,
 300,301,318,362,365,371,394,401,
 409,411,412,417,418,419,422,423.
 \]
 
 暂时不能主张：
 
-1. 已将 codegree 8 全部补到 424/424。当前已完成 `298` 和 `256` 两个 codegree-8 根类型，仍有 16 个；codegree-nine 的六个根类型已经完成。
+1. 已将 codegree 8 全部补到 424/424。当前只有 `298` 的有效完成证书；`256` 已撤回，仍有 17 个；codegree-nine 的六个根类型已经完成。
 2. 已证明 798 个 contact cases 不可约。
 3. 已完成 \(\Delta\le11\) 的 Tuza 证明。
 4. 已改进一般系数。
