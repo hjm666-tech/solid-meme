@@ -32,13 +32,14 @@ from `15465/15471` to `15471/15471`.
 
 ### Codegree eight
 
-Type 298 is contact-complete:
+Roots 298 and 301 are contact-complete:
 
 - 34,171 contact orbits;
 - 44 reusable templates;
+- root 301: 6,080 hard states (`5,178` leaf + `902` one-triangle);
 - independent verifier PASS.
 
-Together with the baseline's 406 certified types, this gives `407/424`
+Together with the baseline's 406 certified types, this gives `408/424`
 completed codegree-eight common-neighbor types under the baseline
 contact-family model.
 
@@ -57,6 +58,31 @@ verified for
 
 This is a strict domain reduction. It does not complete any additional root.
 
+### Second structural layer
+
+A robust one-triangle reduction with cover/deletion overlap is verified for
+18,446 of the 63,382 first-layer exceptional states:
+
+```json
+{"roots": 18, "verified": 18446, "result": "PASS"}
+```
+
+Combined state-domain reduction:
+
+```text
+(77,518 + 18,446) / 140,900 = 68.11%
+```
+
+For root 318, layered p2-p5 searches reduce the remaining pair domain to an
+exact 28-pair residual:
+
+```json
+{"root":318,"pair_domain":15931,"pair_certificates":15903,"remaining_pairs":28,"result":"PASS"}
+```
+
+Root 318 is not claimed complete. The 28 pairs are a precise finite boundary
+for the next structural result.
+
 ## Method
 
 The reduction search uses the full reducible-edge definition. Deletion and
@@ -73,10 +99,13 @@ endpoint spokes, while maintaining:
 - `artifacts/Tuza_codegree9_complete.zip`
 - `artifacts/Tuza_298_complete.zip`
 - `artifacts/Tuza_leaf_reduction.zip`
+- `artifacts/Tuza_structured_reductions_v1.2.0.zip`
 - `artifacts/SHA256SUMS.txt`
 - `docs/Tuza_retraction_2026-12-11.md`
 - `docs/Tuza_leaf_reduction_2026-12-11.md`
 - `docs/leaf_reduction_report.json`
+- `docs/Tuza_progress_2026-12-13.md`
+- `docs/root318_residual_28.json`
 - `docs/Tuza_codegree_priority_note.md`
 - `docs/Tuza_codegree_8_9_阶段报告.md`
 
@@ -108,6 +137,14 @@ Expected final line:
 {"total_states": 140900, "leaf_reducible": 77518, "exceptions": 63382, "result": "PASS"}
 ```
 
+The v1.2.0 verifier additionally replays the root-301 completion and the
+root-318 layered residual:
+
+```powershell
+python verify_root301_two_layer.py
+python verify_root318_progress.py
+```
+
 ## Scope and limitations
 
 This repository does not claim:
@@ -125,10 +162,10 @@ upstream lemma in the maximum-degree-eleven programme.
 
 ## Status
 
-Version `1.1.0` is a correction release. It retains the codegree-nine and
-root-298 results, removes the invalid root-256 artifact, and documents the
-retracted `424/424` claim. The retained certificates were independently
-replayed. The research note has not yet undergone journal peer review.
+Version `1.2.0` adds the 18,446-certificate one-triangle layer, completes
+codegree-eight root 301, and records the exact 28-pair residual for root
+318. All released certificates are replayed independently. The research
+note has not yet undergone journal peer review.
 
 AI tools assisted with certificate generation, code, and exposition. The
 human author remains responsible for the mathematical claims.
