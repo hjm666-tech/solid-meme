@@ -32,14 +32,15 @@ from `15465/15471` to `15471/15471`.
 
 ### Codegree eight
 
-Roots 298 and 301 are contact-complete:
+Roots 298, 301, and 318 are contact-complete:
 
 - 34,171 contact orbits;
 - 44 reusable templates;
 - root 301: 6,080 hard states (`5,178` leaf + `902` one-triangle);
+- root 318: all `15,931/15,931` residual pairs;
 - independent verifier PASS.
 
-Together with the baseline's 406 certified types, this gives `408/424`
+Together with the baseline's 406 certified types, this gives `409/424`
 completed codegree-eight common-neighbor types under the baseline
 contact-family model.
 
@@ -74,14 +75,17 @@ Combined state-domain reduction:
 ```
 
 For root 318, layered p2-p5 searches reduce the remaining pair domain to an
-exact 28-pair residual:
+exact 28-pair residual, and a final cover-plus-packing construction closes
+all 28:
 
 ```json
-{"root":318,"pair_domain":15931,"pair_certificates":15903,"remaining_pairs":28,"result":"PASS"}
+{"root":318,"pair_domain":15931,"pair_certificates":15931,"remaining_pairs":0,"contact_complete":true,"result":"PASS"}
 ```
 
-Root 318 is not claimed complete. The 28 pairs are a precise finite boundary
-for the next structural result.
+The final lemma first chooses a triangle edge cover \(X\), then an
+edge-disjoint packing \(\mathcal P\) with
+\(|X|\le2|\mathcal P|\). Since \(X\) meets every triangle, every edge is a
+safe deletion edge.
 
 ## Method
 
@@ -100,12 +104,14 @@ endpoint spokes, while maintaining:
 - `artifacts/Tuza_298_complete.zip`
 - `artifacts/Tuza_leaf_reduction.zip`
 - `artifacts/Tuza_structured_reductions_v1.2.0.zip`
+- `v1.3.0` release asset: `Tuza_root318_complete_v1.3.0.zip`
 - `artifacts/SHA256SUMS.txt`
 - `docs/Tuza_retraction_2026-12-11.md`
 - `docs/Tuza_leaf_reduction_2026-12-11.md`
 - `docs/leaf_reduction_report.json`
 - `docs/Tuza_progress_2026-12-13.md`
 - `docs/root318_residual_28.json`
+- `docs/Tuza_root318_complete_2026-12-13.md`
 - `docs/Tuza_codegree_priority_note.md`
 - `docs/Tuza_codegree_8_9_阶段报告.md`
 
@@ -142,7 +148,7 @@ root-318 layered residual:
 
 ```powershell
 python verify_root301_two_layer.py
-python verify_root318_progress.py
+python verify_root318_complete.py
 ```
 
 ## Scope and limitations
@@ -162,10 +168,10 @@ upstream lemma in the maximum-degree-eleven programme.
 
 ## Status
 
-Version `1.2.0` adds the 18,446-certificate one-triangle layer, completes
-codegree-eight root 301, and records the exact 28-pair residual for root
-318. All released certificates are replayed independently. The research
-note has not yet undergone journal peer review.
+Version `1.3.0` completes codegree-eight root 318, raising the verified
+census to `409/424`. The final 28 root-318 pairs are covered by a
+cover-plus-packing construction. All released certificates are replayed
+independently. The research note has not yet undergone journal peer review.
 
 AI tools assisted with certificate generation, code, and exposition. The
 human author remains responsible for the mathematical claims.
