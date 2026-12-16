@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "codegree_nine": {
+    "completed": 6,
+    "total": 6,
+    "census": "15471/15471"
+  },
+  "codegree_eight": {
+    "completed_roots": [
+      256,
+      298,
+      300,
+      301,
+      318,
+      362,
+      365,
+      371,
+      394,
+      401,
+      409,
+      411,
+      412,
+      417,
+      418,
+      419,
+      422,
+      423
+    ],
+    "completed_gap_roots": 18,
+    "gap_root_count": 18,
+    "census": "424/424",
+    "remaining_roots": []
+  },
+  "combined_gap_roots": {
+    "completed": 24,
+    "total": 24,
+    "percent": 100.0
+  },
+  "final_roots": {
+    "365": 40675690,
+    "418": 22683480
+  },
+  "storage": {
+    "final_root": "D:\\Tuza_research_2026-12-14",
+    "files": 2156,
+    "gb": 59.760,
+    "e_junction": "E:\\普瑞军\\Tuza_research_2026-12-14 -> D:\\Tuza_research_2026-12-14",
+    "c_certificates_junction": "C:\\Users\\普瑞军\\Documents\\Codex\\2026-12-03\\ai-12-ai-3\\work\\tuza-codegree-11\\source\\certificates -> E -> D"
+  },
+  "disk_free_gb": {
+    "C": 27.77,
+    "D": 106.97,
+    "E": 43.66
+  },
+  "processes": {
+    "python": 0,
+    "robocopy": 0,
+    "scheduled_tasks_remaining": 0
+  },
+  "verification": "PASS"
+}

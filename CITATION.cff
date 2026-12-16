@@ -2,18 +2,17 @@ cff-version: 1.2.0
 message: "If you use this repository or its certificates, please cite this record and the baseline paper."
 title: "Contact-complete codegree reductions for Tuza's conjecture"
 type: software
-version: "1.3.0"
-date-released: "2026-12-13"
+version: "2.0.0"
+date-released: "2026-12-16"
 authors:
   - family-names: "Pu"
     given-names: "Ruijun"
 repository-code: "https://github.com/HJM666-TECH/solid-meme"
 abstract: >-
-  Exact contact-family reductions for six codegree-nine root types and
-  codegree-eight roots 298, 301, and 318, plus a verified two-layer
-  reduction removing 95,964 of 140,900 hard states in the
-  maximum-degree-eleven programme for Tuza's triangle packing-covering
-  conjecture.
+  Final exact contact-family reduction census closing all 18 codegree-eight
+  and all six codegree-nine gap roots in the maximum-degree-eleven programme
+  for Tuza's triangle packing-covering conjecture: codegree eight 424/424
+  and codegree nine 15471/15471.
 keywords:
   - Tuza conjecture
   - triangle packing

@@ -1,8 +1,8 @@
 # Contact-complete codegree reductions for Tuza's conjecture
 
-This repository contains a research note and exact certificate archives for
-local reductions arising in the maximum-degree-eleven programme for Tuza's
-triangle packing-covering conjecture.
+This repository records exact local reductions arising in the
+maximum-degree-eleven programme for Tuza's triangle packing-covering
+conjecture.
 
 **Public repository:** https://github.com/HJM666-TECH/solid-meme
 
@@ -11,168 +11,92 @@ The work builds on:
 - Scott Schubr, *Local reductions at edge codegrees eight and nine for Tuza's
   conjecture*, DOI `10.5281/zenodo.24764111`.
 
-## Results
+## Final census
 
 ### Codegree nine
 
-The six root types
+All six baseline gap roots are complete:
 
 ```text
 32, 1903, 1906, 6186, 10272, 10273
 ```
 
-are contact-complete:
-
 - 6 no-private base graphs;
 - 804 one-private cases;
-- 94,651 two-private contact-pair certificates.
-
-Under the contact-family model of the baseline paper, the census progresses
-from `15465/15471` to `15471/15471`.
+- 94,651 two-private contact-pair certificates;
+- census: `15465/15471 -> 15471/15471`.
 
 ### Codegree eight
 
-Roots 298, 301, and 318 are contact-complete:
-
-- 34,171 contact orbits;
-- 44 reusable templates;
-- root 301: 6,080 hard states (`5,178` leaf + `902` one-triangle);
-- root 318: all `15,931/15,931` residual pairs;
-- independent verifier PASS.
-
-Together with the baseline's 406 certified types, this gives `409/424`
-completed codegree-eight common-neighbor types under the baseline
-contact-family model.
-
-The earlier root-256 certificate and the later `424/424` claim are retracted.
-See `docs/Tuza_retraction_2026-12-11.md` for the exact endpoint-mask error,
-the failed coverage check, and the corrected scope.
-
-### Codegree-eight leaf reduction
-
-Across the same 18 root types, a transferable one-triangle leaf reduction is
-verified for
-
-- 77,518 of 140,900 hard states;
-- 55.02% of the state domain;
-- 63,382 remaining exceptional states.
-
-This is a strict domain reduction. It does not complete any additional root.
-
-### Second structural layer
-
-A robust one-triangle reduction with cover/deletion overlap is verified for
-18,446 of the 63,382 first-layer exceptional states:
-
-```json
-{"roots": 18, "verified": 18446, "result": "PASS"}
-```
-
-Combined state-domain reduction:
+All 18 baseline gap roots are complete:
 
 ```text
-(77,518 + 18,446) / 140,900 = 68.11%
+256, 298, 300, 301, 318, 362, 365, 371, 394,
+401, 409, 411, 412, 417, 418, 419, 422, 423
 ```
 
-For root 318, layered p2-p5 searches reduce the remaining pair domain to an
-exact 28-pair residual, and a final cover-plus-packing construction closes
-all 28:
+- census: `406/424 -> 424/424`;
+- 17 standard roots: 111,833,555 residual-pair certificates;
+- root 298: 44 reusable templates covering 34,171 pair orbits;
+- final state layers: 77,518 leaf states and 18,446 robust
+  one-triangle states.
 
-```json
-{"root":318,"pair_domain":15931,"pair_certificates":15931,"remaining_pairs":0,"contact_complete":true,"result":"PASS"}
-```
-
-The final lemma first chooses a triangle edge cover \(X\), then an
-edge-disjoint packing \(\mathcal P\) with
-\(|X|\le2|\mathcal P|\). Since \(X\) meets every triangle, every edge is a
-safe deletion edge.
+Thus all 24 roots omitted by the baseline certificate census are now
+established in the baseline contact-family model.
 
 ## Method
 
-The reduction search uses the full reducible-edge definition. Deletion and
-cover edges may be chosen from the specified local graph, rather than only
-endpoint spokes, while maintaining:
+The final construction uses the full reducible-edge model. If \(X\) hits
+every triangle and \(\mathcal P\) is an edge-disjoint triangle packing with
+\(|X|\le2|\mathcal P|\), put all packed edges outside \(X\) into the
+deletion set \(F\). Then \((F,\mathcal P,X)\) is a valid reduction.
 
-- edge-disjoint packing triangles;
-- a cover meeting every triangle that intersects the deletion set;
-- packed edges outside the deletion set belonging to the cover;
-- `|cover| <= 2 |packing|`.
+The search progressively applies:
 
-## Artifacts
+1. contact-edge and private-edge leaf reductions;
+2. robust one-triangle reductions with cover/deletion overlap;
+3. structured p2-p5 searches where useful;
+4. greedy cover-plus-packing reductions;
+5. solver-free exact replay, including complete contact-domain coverage.
 
-- `artifacts/Tuza_codegree9_complete.zip`
-- `artifacts/Tuza_298_complete.zip`
-- `artifacts/Tuza_leaf_reduction.zip`
-- `artifacts/Tuza_structured_reductions_v1.2.0.zip`
-- `v1.3.0` release asset: `Tuza_root318_complete_v1.3.0.zip`
-- `artifacts/SHA256SUMS.txt`
-- `docs/Tuza_retraction_2026-12-11.md`
-- `docs/Tuza_leaf_reduction_2026-12-11.md`
-- `docs/leaf_reduction_report.json`
-- `docs/Tuza_progress_2026-12-13.md`
-- `docs/root318_residual_28.json`
-- `docs/Tuza_root318_complete_2026-12-13.md`
-- `docs/Tuza_codegree_priority_note.md`
-- `docs/Tuza_codegree_8_9_阶段报告.md`
+## Final version
 
-Each archive contains the relevant certificate files, Python verifier, and
-reproduction instructions.
+Version `2.0.0` records the final `424/424` and `15471/15471` census.
 
-The root-298 verifier builds each contact pair from the two endpoint
-positions and replays all 34,171 template assignments:
+Primary documents:
 
-```powershell
-python verify_298.py
-```
+- `docs/Tuza_final_report_2026-12-16.md`;
+- `docs/root_completion_manifest_final_2026-12-15.json`;
+- `docs/final_certificate_index.json`;
+- `v2.0.0` release asset: `Tuza_final_audit_v2.0.0.zip`.
 
-Expected output:
-
-```json
-{"root": 298, "pair_orbits": 34171, "templates": 44, "verified": 34171, "result": "PASS"}
-```
-
-The leaf-domain verifier is also solver-free:
-
-```powershell
-python verify_leaf_reductions.py
-```
-
-Expected final line:
-
-```json
-{"total_states": 140900, "leaf_reducible": 77518, "exceptions": 63382, "result": "PASS"}
-```
-
-The v1.2.0 verifier additionally replays the root-301 completion and the
-root-318 layered residual:
-
-```powershell
-python verify_root301_two_layer.py
-python verify_root318_complete.py
-```
+The complete raw certificate archive is 59.755 GB (2,156 files) and is
+kept outside GitHub at `D:\Tuza_research_2026-12-14`. The release audit
+bundle includes the final report, manifests, the complete 2,156-file
+size index, state-level evidence, and replay tooling.
 
 ## Scope and limitations
 
 This repository does not claim:
 
-- all 424 codegree-eight types;
-- a valid root-256 completion;
-- a complete maximum-degree-eleven proof;
+- a from-scratch formalization of every step in the maximum-degree-eleven
+  programme;
 - a new universal coefficient for Tuza's conjecture;
-- a solution to Tuza's conjecture;
-- peer-reviewed status.
+- a solution of Tuza's conjecture;
+- journal peer-reviewed status.
 
-The verified census is a finite contact-family reduction result in the
-baseline paper's model. It is not an independent formalization of every
-upstream lemma in the maximum-degree-eleven programme.
+The completed result is a finite local-reduction contact census in the
+baseline paper's model.
 
-## Status
+## History
 
-Version `1.3.0` completes codegree-eight root 318, raising the verified
-census to `409/424`. The final 28 root-318 pairs are covered by a
-cover-plus-packing construction. All released certificates are replayed
-independently. The research note has not yet undergone journal peer review.
+- `v1.0.0`: initial codegree-nine/root-298 package; root-256 claim
+  subsequently retracted;
+- `v1.1.0`: correction and leaf-reduction release;
+- `v1.2.0`: robust one-triangle layer and root-301 completion;
+- `v1.3.0`: root-318 completion;
+- `v2.0.0`: final codegree-eight `424/424` and codegree-nine
+  `15471/15471`.
 
 AI tools assisted with certificate generation, code, and exposition. The
 human author remains responsible for the mathematical claims.
-
